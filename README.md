@@ -1,6 +1,6 @@
 #  Lucas silva
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor FrontEnd`**
 
 Me chamo Lucas Leite da silva, tenho 30 anos e sou natural de limeira - São Paulo. . Atualmente, estou estudando Programação, para inciar uma nova carreira. Aproveitando Todo meu amor Por Tecnologia. 
 <p align="left">
